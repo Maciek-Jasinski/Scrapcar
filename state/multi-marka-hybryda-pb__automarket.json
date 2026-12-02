@@ -1,33 +1,9 @@
 {
-  "330705": {
-    "id": "330705",
-    "brand": "lexus",
-    "model": "es",
-    "url": "https://automarket.pl/oferta/lexus/es/330705/leasing"
-  },
   "313871": {
     "id": "313871",
     "brand": "skoda",
     "model": "superb",
     "url": "https://automarket.pl/oferta/skoda/superb/313871/leasing"
-  },
-  "331299": {
-    "id": "331299",
-    "brand": "lexus",
-    "model": "es",
-    "url": "https://automarket.pl/oferta/lexus/es/331299/leasing"
-  },
-  "332586": {
-    "id": "332586",
-    "brand": "lexus",
-    "model": "es",
-    "url": "https://automarket.pl/oferta/lexus/es/332586/leasing"
-  },
-  "331533": {
-    "id": "331533",
-    "brand": "audi",
-    "model": "a4",
-    "url": "https://automarket.pl/oferta/audi/a4/331533/leasing"
   },
   "332556": {
     "id": "332556",
@@ -131,17 +107,17 @@
     "model": "k4",
     "url": "https://automarket.pl/oferta/kia/k4/336588/leasing"
   },
-  "336999": {
-    "id": "336999",
-    "brand": "kia",
-    "model": "xceed",
-    "url": "https://automarket.pl/oferta/kia/xceed/336999/leasing"
-  },
   "341595": {
     "id": "341595",
     "brand": "skoda",
     "model": "superb",
     "url": "https://automarket.pl/oferta/skoda/superb/341595/leasing"
+  },
+  "342723": {
+    "id": "342723",
+    "brand": "audi",
+    "model": "a4",
+    "url": "https://automarket.pl/oferta/audi/a4/342723/leasing"
   },
   "334299": {
     "id": "334299",
@@ -161,6 +137,12 @@
     "model": "octavia",
     "url": "https://automarket.pl/oferta/skoda/octavia/326210/leasing"
   },
+  "330294": {
+    "id": "330294",
+    "brand": "audi",
+    "model": "a3",
+    "url": "https://automarket.pl/oferta/audi/a3/330294/leasing"
+  },
   "332316": {
     "id": "332316",
     "brand": "audi",
@@ -173,16 +155,10 @@
     "model": "fabia",
     "url": "https://automarket.pl/oferta/skoda/fabia/341757/leasing"
   },
-  "330294": {
-    "id": "330294",
-    "brand": "audi",
-    "model": "a3",
-    "url": "https://automarket.pl/oferta/audi/a3/330294/leasing"
-  },
-  "342723": {
-    "id": "342723",
+  "331533": {
+    "id": "331533",
     "brand": "audi",
     "model": "a4",
-    "url": "https://automarket.pl/oferta/audi/a4/342723/leasing"
+    "url": "https://automarket.pl/oferta/audi/a4/331533/leasing"
   }
 }

@@ -5,12 +5,6 @@
     "model": "arteon",
     "url": "https://automarket.pl/oferta/volkswagen/arteon/277262/leasing"
   },
-  "269238": {
-    "id": "269238",
-    "brand": "volkswagen",
-    "model": "arteon",
-    "url": "https://automarket.pl/oferta/volkswagen/arteon/269238/leasing"
-  },
   "316343": {
     "id": "316343",
     "brand": "volkswagen",
@@ -40,5 +34,11 @@
     "brand": "volkswagen",
     "model": "arteon",
     "url": "https://automarket.pl/oferta/volkswagen/arteon/328062/leasing"
+  },
+  "269238": {
+    "id": "269238",
+    "brand": "volkswagen",
+    "model": "arteon",
+    "url": "https://automarket.pl/oferta/volkswagen/arteon/269238/leasing"
   }
 }
