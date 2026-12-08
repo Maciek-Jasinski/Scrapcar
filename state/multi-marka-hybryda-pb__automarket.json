@@ -1,4 +1,10 @@
 {
+  "313871": {
+    "id": "313871",
+    "brand": "skoda",
+    "model": "superb",
+    "url": "https://automarket.pl/oferta/skoda/superb/313871/leasing"
+  },
   "324122": {
     "id": "324122",
     "brand": "bmw",
@@ -16,12 +22,6 @@
     "brand": "mazda",
     "model": "3",
     "url": "https://automarket.pl/oferta/mazda/3/335982/leasing"
-  },
-  "313871": {
-    "id": "313871",
-    "brand": "skoda",
-    "model": "superb",
-    "url": "https://automarket.pl/oferta/skoda/superb/313871/leasing"
   },
   "297812": {
     "id": "297812",
@@ -154,5 +154,11 @@
     "brand": "audi",
     "model": "a3",
     "url": "https://automarket.pl/oferta/audi/a3/332316/leasing"
+  },
+  "342954": {
+    "id": "342954",
+    "brand": "bmw",
+    "model": "seria-3",
+    "url": "https://automarket.pl/oferta/bmw/seria-3/342954/leasing"
   }
 }
