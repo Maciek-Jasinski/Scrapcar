@@ -131,6 +131,12 @@
     "model": "camry",
     "url": "https://automarket.pl/oferta/toyota/camry/345144/leasing"
   },
+  "345687": {
+    "id": "345687",
+    "brand": "bmw",
+    "model": "seria-1",
+    "url": "https://automarket.pl/oferta/bmw/seria-1/345687/leasing"
+  },
   "342954": {
     "id": "342954",
     "brand": "bmw",
@@ -166,11 +172,5 @@
     "brand": "skoda",
     "model": "fabia",
     "url": "https://automarket.pl/oferta/skoda/fabia/342936/leasing"
-  },
-  "345687": {
-    "id": "345687",
-    "brand": "bmw",
-    "model": "seria-1",
-    "url": "https://automarket.pl/oferta/bmw/seria-1/345687/leasing"
   }
 }
