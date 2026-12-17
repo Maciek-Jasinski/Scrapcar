@@ -1,4 +1,10 @@
 {
+  "313871": {
+    "id": "313871",
+    "brand": "skoda",
+    "model": "superb",
+    "url": "https://automarket.pl/oferta/skoda/superb/313871/leasing"
+  },
   "324122": {
     "id": "324122",
     "brand": "bmw",
@@ -10,12 +16,6 @@
     "brand": "mazda",
     "model": "3",
     "url": "https://automarket.pl/oferta/mazda/3/335982/leasing"
-  },
-  "313871": {
-    "id": "313871",
-    "brand": "skoda",
-    "model": "superb",
-    "url": "https://automarket.pl/oferta/skoda/superb/313871/leasing"
   },
   "297812": {
     "id": "297812",
@@ -77,11 +77,11 @@
     "model": "3",
     "url": "https://automarket.pl/oferta/mazda/3/329253/leasing"
   },
-  "336246": {
-    "id": "336246",
-    "brand": "skoda",
-    "model": "octavia",
-    "url": "https://automarket.pl/oferta/skoda/octavia/336246/leasing"
+  "334299": {
+    "id": "334299",
+    "brand": "audi",
+    "model": "a3",
+    "url": "https://automarket.pl/oferta/audi/a3/334299/leasing"
   },
   "336588": {
     "id": "336588",
@@ -107,29 +107,11 @@
     "model": "a4",
     "url": "https://automarket.pl/oferta/audi/a4/342723/leasing"
   },
-  "342954": {
-    "id": "342954",
-    "brand": "bmw",
-    "model": "seria-3",
-    "url": "https://automarket.pl/oferta/bmw/seria-3/342954/leasing"
-  },
   "344283": {
     "id": "344283",
     "brand": "kia",
     "model": "xceed",
     "url": "https://automarket.pl/oferta/kia/xceed/344283/leasing"
-  },
-  "345144": {
-    "id": "345144",
-    "brand": "toyota",
-    "model": "camry",
-    "url": "https://automarket.pl/oferta/toyota/camry/345144/leasing"
-  },
-  "334299": {
-    "id": "334299",
-    "brand": "audi",
-    "model": "a3",
-    "url": "https://automarket.pl/oferta/audi/a3/334299/leasing"
   },
   "319100": {
     "id": "319100",
@@ -148,6 +130,18 @@
     "brand": "skoda",
     "model": "fabia",
     "url": "https://automarket.pl/oferta/skoda/fabia/341757/leasing"
+  },
+  "343080": {
+    "id": "343080",
+    "brand": "kia",
+    "model": "xceed",
+    "url": "https://automarket.pl/oferta/kia/xceed/343080/pozyczka"
+  },
+  "343107": {
+    "id": "343107",
+    "brand": "kia",
+    "model": "xceed",
+    "url": "https://automarket.pl/oferta/kia/xceed/343107/pozyczka"
   },
   "342936": {
     "id": "342936",
