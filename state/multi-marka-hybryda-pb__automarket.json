@@ -23,12 +23,6 @@
     "model": "octavia",
     "url": "https://automarket.pl/oferta/skoda/octavia/336246/leasing"
   },
-  "297812": {
-    "id": "297812",
-    "brand": "mazda",
-    "model": "6",
-    "url": "https://automarket.pl/oferta/mazda/6/297812/leasing"
-  },
   "297269": {
     "id": "297269",
     "brand": "mazda",
@@ -107,23 +101,29 @@
     "model": "a4",
     "url": "https://automarket.pl/oferta/audi/a4/342723/leasing"
   },
+  "297812": {
+    "id": "297812",
+    "brand": "mazda",
+    "model": "6",
+    "url": "https://automarket.pl/oferta/mazda/6/297812/leasing"
+  },
   "344283": {
     "id": "344283",
     "brand": "kia",
     "model": "xceed",
     "url": "https://automarket.pl/oferta/kia/xceed/344283/leasing"
   },
+  "345687": {
+    "id": "345687",
+    "brand": "bmw",
+    "model": "seria-1",
+    "url": "https://automarket.pl/oferta/bmw/seria-1/345687/leasing"
+  },
   "346941": {
     "id": "346941",
     "brand": "toyota",
     "model": "camry",
     "url": "https://automarket.pl/oferta/toyota/camry/346941/leasing"
-  },
-  "305360": {
-    "id": "305360",
-    "brand": "audi",
-    "model": "a3",
-    "url": "https://automarket.pl/oferta/audi/a3/305360/leasing"
   },
   "319100": {
     "id": "319100",
@@ -166,11 +166,5 @@
     "brand": "audi",
     "model": "a3",
     "url": "https://automarket.pl/oferta/audi/a3/330294/leasing"
-  },
-  "345687": {
-    "id": "345687",
-    "brand": "bmw",
-    "model": "seria-1",
-    "url": "https://automarket.pl/oferta/bmw/seria-1/345687/leasing"
   }
 }
