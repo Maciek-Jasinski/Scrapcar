@@ -1,45 +1,21 @@
 {
-  "313871": {
-    "id": "313871",
-    "brand": "skoda",
-    "model": "superb",
-    "url": "https://automarket.pl/oferta/skoda/superb/313871/leasing"
-  },
-  "324122": {
-    "id": "324122",
-    "brand": "bmw",
-    "model": "seria-3",
-    "url": "https://automarket.pl/oferta/bmw/seria-3/324122/leasing"
-  },
-  "335982": {
-    "id": "335982",
-    "brand": "mazda",
-    "model": "3",
-    "url": "https://automarket.pl/oferta/mazda/3/335982/leasing"
-  },
-  "336246": {
-    "id": "336246",
-    "brand": "skoda",
-    "model": "octavia",
-    "url": "https://automarket.pl/oferta/skoda/octavia/336246/leasing"
-  },
   "297269": {
     "id": "297269",
     "brand": "mazda",
     "model": "3",
     "url": "https://automarket.pl/oferta/mazda/3/297269/leasing"
   },
-  "308513": {
-    "id": "308513",
-    "brand": "volkswagen",
-    "model": "t-roc",
-    "url": "https://automarket.pl/oferta/volkswagen/t-roc/308513/leasing"
-  },
   "313139": {
     "id": "313139",
     "brand": "mazda",
     "model": "6",
     "url": "https://automarket.pl/oferta/mazda/6/313139/leasing"
+  },
+  "313871": {
+    "id": "313871",
+    "brand": "skoda",
+    "model": "superb",
+    "url": "https://automarket.pl/oferta/skoda/superb/313871/leasing"
   },
   "321536": {
     "id": "321536",
@@ -52,6 +28,12 @@
     "brand": "bmw",
     "model": "seria-3",
     "url": "https://automarket.pl/oferta/bmw/seria-3/322073/leasing"
+  },
+  "324122": {
+    "id": "324122",
+    "brand": "bmw",
+    "model": "seria-3",
+    "url": "https://automarket.pl/oferta/bmw/seria-3/324122/leasing"
   },
   "320990": {
     "id": "320990",
@@ -77,6 +59,18 @@
     "model": "a3",
     "url": "https://automarket.pl/oferta/audi/a3/334299/leasing"
   },
+  "297812": {
+    "id": "297812",
+    "brand": "mazda",
+    "model": "6",
+    "url": "https://automarket.pl/oferta/mazda/6/297812/leasing"
+  },
+  "335982": {
+    "id": "335982",
+    "brand": "mazda",
+    "model": "3",
+    "url": "https://automarket.pl/oferta/mazda/3/335982/leasing"
+  },
   "336588": {
     "id": "336588",
     "brand": "kia",
@@ -101,17 +95,17 @@
     "model": "a4",
     "url": "https://automarket.pl/oferta/audi/a4/342723/leasing"
   },
-  "297812": {
-    "id": "297812",
-    "brand": "mazda",
-    "model": "6",
-    "url": "https://automarket.pl/oferta/mazda/6/297812/leasing"
-  },
   "344283": {
     "id": "344283",
     "brand": "kia",
     "model": "xceed",
     "url": "https://automarket.pl/oferta/kia/xceed/344283/leasing"
+  },
+  "319100": {
+    "id": "319100",
+    "brand": "skoda",
+    "model": "scala",
+    "url": "https://automarket.pl/oferta/skoda/scala/319100/leasing"
   },
   "345687": {
     "id": "345687",
@@ -125,11 +119,11 @@
     "model": "camry",
     "url": "https://automarket.pl/oferta/toyota/camry/346941/leasing"
   },
-  "319100": {
-    "id": "319100",
+  "336246": {
+    "id": "336246",
     "brand": "skoda",
-    "model": "scala",
-    "url": "https://automarket.pl/oferta/skoda/scala/319100/leasing"
+    "model": "octavia",
+    "url": "https://automarket.pl/oferta/skoda/octavia/336246/leasing"
   },
   "341757": {
     "id": "341757",
@@ -155,6 +149,12 @@
     "model": "fabia",
     "url": "https://automarket.pl/oferta/skoda/fabia/342936/leasing"
   },
+  "308513": {
+    "id": "308513",
+    "brand": "volkswagen",
+    "model": "t-roc",
+    "url": "https://automarket.pl/oferta/volkswagen/t-roc/308513/leasing"
+  },
   "326210": {
     "id": "326210",
     "brand": "skoda",
@@ -166,5 +166,11 @@
     "brand": "audi",
     "model": "a3",
     "url": "https://automarket.pl/oferta/audi/a3/330294/leasing"
+  },
+  "348297": {
+    "id": "348297",
+    "brand": "skoda",
+    "model": "superb",
+    "url": "https://automarket.pl/oferta/skoda/superb/348297/leasing"
   }
 }
