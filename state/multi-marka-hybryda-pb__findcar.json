@@ -1,4 +1,16 @@
 {
+  "012502210": {
+    "id": "012502210",
+    "brand": "skoda",
+    "title": "SkodaOctavia Selection",
+    "url": "https://findcar.pl/oferty-dealerow/skoda-octavia-uzywany-2025-benzyna-czarny-naped-przod-sedan-limuzyna-mazowieckie-volkswagen-porsche-warszawa-polczynska-012502210"
+  },
+  "062242024": {
+    "id": "062242024",
+    "brand": "toyota",
+    "title": "ToyotaCamry 2.5 Hybrid Comfort CVT",
+    "url": "https://findcar.pl/oferty-dealerow/toyota-camry-uzywany-2023-hybryda-czarny-naped-przod-sedan-dolnoslaskie-toyota-wroclaw-dlugoleka-062242024"
+  },
   "089224133": {
     "id": "089224133",
     "brand": "volkswagen",
@@ -149,12 +161,6 @@
     "title": "SkodaScala",
     "url": "https://findcar.pl/oferty-dealerow/skoda-scala-uzywany-2024-benzyna-szary-naped-przod-kompakt-lodzkie-volkswagen-krotoski-lodz-048997360"
   },
-  "054552202": {
-    "id": "054552202",
-    "brand": "volkswagen",
-    "title": "VolkswagenT-Roc Life 1.5 eTSI 110 kW / 150 KM automatyczna, DSG 7-stopniowa",
-    "url": "https://findcar.pl/oferty-dealerow/volkswagen-t-roc-uzywany-2025-hybryda-mhev-benzyna-bialy-naped-przod-kompakt-mazowieckie-volkswagen-porsche-warszawa-polczynska-054552202"
-  },
   "070815720": {
     "id": "070815720",
     "brand": "skoda",
@@ -274,6 +280,12 @@
     "brand": "skoda",
     "title": "SkodaScala",
     "url": "https://findcar.pl/oferty-dealerow/skoda-scala-uzywany-2023-benzyna-bialy-naped-przod-kompakt-wielkopolskie-volkswagen-porsche-poznan-krancowa-044352583"
+  },
+  "054552202": {
+    "id": "054552202",
+    "brand": "volkswagen",
+    "title": "VolkswagenT-Roc Life 1.5 eTSI 110 kW / 150 KM automatyczna, DSG 7-stopniowa",
+    "url": "https://findcar.pl/oferty-dealerow/volkswagen-t-roc-uzywany-2025-hybryda-mhev-benzyna-bialy-naped-przod-kompakt-mazowieckie-volkswagen-porsche-warszawa-polczynska-054552202"
   },
   "065648448": {
     "id": "065648448",
