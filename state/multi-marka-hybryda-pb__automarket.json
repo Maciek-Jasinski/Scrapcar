@@ -41,12 +41,6 @@
     "model": "a3",
     "url": "https://automarket.pl/oferta/audi/a3/334299/leasing"
   },
-  "336246": {
-    "id": "336246",
-    "brand": "skoda",
-    "model": "octavia",
-    "url": "https://automarket.pl/oferta/skoda/octavia/336246/leasing"
-  },
   "336588": {
     "id": "336588",
     "brand": "kia",
@@ -82,6 +76,12 @@
     "brand": "toyota",
     "model": "camry",
     "url": "https://automarket.pl/oferta/toyota/camry/346941/leasing"
+  },
+  "336246": {
+    "id": "336246",
+    "brand": "skoda",
+    "model": "octavia",
+    "url": "https://automarket.pl/oferta/skoda/octavia/336246/leasing"
   },
   "345687": {
     "id": "345687",
