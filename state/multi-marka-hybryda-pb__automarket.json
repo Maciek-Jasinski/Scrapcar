@@ -71,6 +71,12 @@
     "model": "scala",
     "url": "https://automarket.pl/oferta/skoda/scala/319100/leasing"
   },
+  "345687": {
+    "id": "345687",
+    "brand": "bmw",
+    "model": "seria-1",
+    "url": "https://automarket.pl/oferta/bmw/seria-1/345687/leasing"
+  },
   "346941": {
     "id": "346941",
     "brand": "toyota",
@@ -82,12 +88,6 @@
     "brand": "skoda",
     "model": "octavia",
     "url": "https://automarket.pl/oferta/skoda/octavia/336246/leasing"
-  },
-  "345687": {
-    "id": "345687",
-    "brand": "bmw",
-    "model": "seria-1",
-    "url": "https://automarket.pl/oferta/bmw/seria-1/345687/leasing"
   },
   "341757": {
     "id": "341757",
